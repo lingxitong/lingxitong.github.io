@@ -79,8 +79,8 @@ awards:
 
 
 service:
-# - name: Reviewer of <a href="https://www.embs.org/jbhi/">Journal of Biomedical and Health Informatics (JBHI)</a>
 - name: Reviewer of <a href="https://acmmm2024.org/">ACM-MM</a>, <a href="https://conferences.miccai.org/2025/">MICCAI</a>, <a href="https://aaai.org/conference/aaai/aaai-26/">AAAI</a>, <a href="https://iclr.cc/">ICLR</a>, <a href="https://cvpr.thecvf.com/">CVPR</a>
+- name: Reviewer of <a href="https://www.nature.com/sdata/">Scientific Data</a>, <a href="https://www.embs.org/jbhi/">IEEE JBHI</a>, <a href="https://www.sciencedirect.com/journal/pattern-recognition">Pattern Recognition (PR)</a>, <a href="https://ieee-cas.org/publication/tcsvt">IEEE TCSVT</a>
 
 # Feel free to replace the footer text if you would like to, but I will greatly appreciate it 
 # if you keep the link to the template so that more people can benefit from it. Thanks!
