@@ -2,11 +2,7 @@
     <h6 class="p-3 mb-0 border-bottom border-gray">Supervisor</h6>
     <div class="px-3 pt-3 pb-2">
         <p class="small text-muted mb-2">Students I have mentored:</p>
-        <ul class="list-unstyled row small mb-1">
-            {% for student in site.data.profile.supervisor.students %}
-            <li class="col-6 col-md-4 col-lg-3 mb-2">{{ student | escape }}</li>
-            {% endfor %}
-        </ul>
+        <p class="small mb-2">{{ site.data.profile.supervisor.students | join: '、' | escape }}</p>
         <p class="small text-muted mb-2">{{ site.data.profile.supervisor.message | escape }}</p>
     </div>
 </div>
