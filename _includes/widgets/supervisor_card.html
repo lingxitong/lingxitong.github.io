@@ -1,8 +1,6 @@
 <div class="my-3 bg-white shadow-sm rounded-sm">
     <h6 class="p-3 mb-0 border-bottom border-gray">Supervisor</h6>
     <div class="px-3 pt-3 pb-2">
-        <p class="small text-muted mb-2">Students I have mentored:</p>
         <p class="small mb-2">{{ site.data.profile.supervisor.students | join: '、' | escape }}</p>
-        <p class="small text-muted mb-2">{{ site.data.profile.supervisor.message | escape }}</p>
     </div>
 </div>
